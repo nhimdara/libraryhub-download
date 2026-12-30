@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LibraryHub for Android — Download Official APK v1.0.0</title>
+    <meta
+      name="description"
+      content="Download LibraryHub v1.0.0 for Android. Browse your library catalog, read digital previews in-app, track book loans, scan barcodes, and get smart recommendations with an AI assistant."
+    />
+    <meta
+      name="keywords"
+      content="LibraryHub, Android APK, download LibraryHub, book library app, AI reading assistant, barcode scanner, loan tracker"
+    />
+    <meta name="theme-color" content="#1E3A8A" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LibraryHub for Android — Official APK Download" />
+    <meta
+      property="og:description"
+      content="Smart mobile library companion with instant catalog search, in-app reader, loan reminders, barcode scanning, and AI reading assistant."
+    />
+    <meta property="og:image" content="/images/icon-512.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LibraryHub for Android — Official APK v1.0.0" />
+    <meta
+      name="twitter:description"
+      content="Download LibraryHub v1.0.0 directly for Android 7.0+ devices."
+    />
+    <meta name="twitter:image" content="/images/icon-512.png" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/images/libraryhub-logo.svg" />
+    <link rel="apple-touch-icon" href="/images/icon-192.png" />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono (matching the app) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "LibraryHub",
+        "operatingSystem": "Android 7.0+",
+        "applicationCategory": "ReferenceApplication",
+        "softwareVersion": "1.0.0",
+        "fileSize": "73.0 MB",
+        "downloadUrl": "https://github.com/nhimdara/libraryhub-download/releases/download/v1.0.0/LibraryHub-v1.0.0.apk",
+        "description": "A modern mobile library application featuring book catalog search, in-app digital reader, loan tracking, barcode circulation scanner, and an AI reading assistant.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('libraryhub-theme')
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark')
+          }
+        } catch {}
+      })()
+    </script>
+  </head>
+  <body class="bg-[#F7F8FC] text-[#1A1B22] antialiased selection:bg-[#3F51B5]/20 dark:bg-[#0D0F16] dark:text-[#F7F8FC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
